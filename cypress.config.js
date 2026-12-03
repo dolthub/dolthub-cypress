@@ -8,7 +8,6 @@ export default defineConfig({
   e2e: {
     baseUrl: "https://www.dolthub.com",
     specPattern: "cypress/e2e/dolthub/**/*.{js,jsx,ts,tsx}",
-    allowCypressEnv: false,
     setupNodeEvents(on) {
       on("task", {
         log(message) {
