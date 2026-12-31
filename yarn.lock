@@ -1607,9 +1607,9 @@ __metadata:
   linkType: hard
 
 "@isaacs/nonrecursive-glob-match@npm:^1.0.1":
-  version: 1.0.3
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.0.3"
-  checksum: 10/b163380c2a4eab632b180c3dace65443e3064ebb58e228b5eab5630ceafd4581356aa63eb624d5634876c729e0797c45462ef2ef3ef35df0bb1bddbda6380447
+  version: 1.1.15
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
+  checksum: 10/794fdc359780c727fd2ff6a43311a2fc33d836c0a1cfa8d0c3e3ee1f7adac0faeee359d8c9b03fa924c16c624f9587def64d265a5eb20583a0aac04db4dea46b
   languageName: node
   linkType: hard
 
