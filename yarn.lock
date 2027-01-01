@@ -1781,13 +1781,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/esrecurse@npm:^4.3.1":
-  version: 4.3.1
-  resolution: "@types/esrecurse@npm:4.3.1"
-  checksum: 10/ada5798554b76ac466e90fff26a769b65f905666f32988dcd1b6cf8288896e0fb53080843fd644bf731d16719a6e09b155d623ce36545b75abdd99bb6dcec114
-  languageName: node
-  linkType: hard
-
 "@types/estree@npm:^1.0.6":
   version: 1.0.7
   resolution: "@types/estree@npm:1.0.7"
@@ -2558,9 +2551,9 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.74.0"
     cypress: "npm:^16.4.0"
     cypress-file-upload: "npm:^5.0.8"
-    eslint: "npm:^10.16.0"
-    eslint-config-prettier: "npm:^10.1.9"
-    eslint-plugin-cypress: "npm:^7.2.0"
+    eslint: "npm:^10.17.0"
+    eslint-config-prettier: "npm:^10.2.0"
+    eslint-plugin-cypress: "npm:^7.3.0"
     npm-run-all2: "npm:^9.1.0"
     prettier: "npm:^3.10.1"
     typescript: "npm:^5.9.3"
@@ -2690,41 +2683,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.9":
-  version: 10.1.9
-  resolution: "eslint-config-prettier@npm:10.1.9"
+"eslint-config-prettier@npm:^10.2.0":
+  version: 10.2.0
+  resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10/f6ed0e629bc5386f4edd4242c66b62aa6752a313a4fda2a49fe0518ed83c10044c587e2ebf20b0ac989cbc2f5f9343e0427760f1420638e1474ba34ef0b90baf
+  checksum: 10/b9ced6e85464bd425786532e70b5e84f4e418e13adfe195af773c3a2ce3c25c544e36b2bf7a24a8f9544a74e9840dcb5ec9c9be5daf328ef61613ca3a6bf661b
   languageName: node
   linkType: hard
 
-"eslint-plugin-cypress@npm:^7.2.0":
-  version: 7.2.0
-  resolution: "eslint-plugin-cypress@npm:7.2.0"
+"eslint-plugin-cypress@npm:^7.3.0":
+  version: 7.3.0
+  resolution: "eslint-plugin-cypress@npm:7.3.0"
   dependencies:
-    globals: "npm:^17.14.0"
+    globals: "npm:^17.15.0"
   peerDependencies:
     "@typescript-eslint/parser": ">=8"
     eslint: ">=10"
   peerDependenciesMeta:
     "@typescript-eslint/parser":
       optional: true
-  checksum: 10/9f621bb157bc81bfebd89b753c2db749ced3d0b79f80bc64ac2fbdb7d3f14a7507b99608646d8efdad5353dfbadb791446c0b3e0f15be923d48836bf07c4fbe1
+  checksum: 10/49618046e941a56ba85c9519de5a36d677ed25e31342b1a02e1e664577877424d352ae7a4ecb8ddffe044aa73d9ef9dca809258f629cdb86b8523eca81a55669
   languageName: node
   linkType: hard
 
-"eslint-scope@npm:^9.1.2":
-  version: 9.1.2
-  resolution: "eslint-scope@npm:9.1.2"
+"eslint-scope@npm:^9.1.3":
+  version: 9.1.3
+  resolution: "eslint-scope@npm:9.1.3"
   dependencies:
-    "@types/esrecurse": "npm:^4.3.1"
     "@types/estree": "npm:^1.0.8"
-    esrecurse: "npm:^4.3.0"
     estraverse: "npm:^5.2.0"
-  checksum: 10/d102a22525020be99a6897c0d5570b16a387b251e661ba70cedb4f983536d5acd45b9ea2ee05b63ab04f6c35e4f2ed00a113d1c6fb5f61ff879d92e46d0c2f15
+  checksum: 10/5162abb4756aafe9dabbaa1252fd39a899c21ff7922335773d0109a1850e6c668456e19abd2b213864fe2562272e5b01a955a46d6fa10eac91f6470cff61586f
   languageName: node
   linkType: hard
 
@@ -2742,9 +2733,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.16.0":
-  version: 10.16.0
-  resolution: "eslint@npm:10.16.0"
+"eslint@npm:^10.17.0":
+  version: 10.17.0
+  resolution: "eslint@npm:10.17.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
@@ -2760,7 +2751,7 @@ __metadata:
     cross-spawn: "npm:^7.0.6"
     debug: "npm:^4.3.2"
     escape-string-regexp: "npm:^4.0.0"
-    eslint-scope: "npm:^9.1.2"
+    eslint-scope: "npm:^9.1.3"
     eslint-visitor-keys: "npm:^5.0.1"
     espree: "npm:^11.2.0"
     esquery: "npm:^1.7.0"
@@ -2783,7 +2774,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10/b7ff67a08189f30b650aca1aa8b39c8a466b502c293fe0e701706963868ab2f393126ab4b948baab7a44c92490a723b3d6227e3f2adb5ba142ce865eb6ee8348
+  checksum: 10/e7774b63342b83e00456eea974b6df450642438301ef67687d061577de04e8ec7b9a3e1f9a16aff04efd7ddfe8ec0eace4146af6258204a53b1a9b04a2755e5a
   languageName: node
   linkType: hard
 
@@ -2804,15 +2795,6 @@ __metadata:
   dependencies:
     estraverse: "npm:^5.1.0"
   checksum: 10/4afaf3089367e1f5885caa116ef386dffd8bfd64da21fd3d0e56e938d2667cfb2e5400ab4a825aa70e799bb3741e5b5d63c0b94d86e2d4cf3095c9e64b2f5a15
-  languageName: node
-  linkType: hard
-
-"esrecurse@npm:^4.3.0":
-  version: 4.3.0
-  resolution: "esrecurse@npm:4.3.0"
-  dependencies:
-    estraverse: "npm:^5.2.0"
-  checksum: 10/44ffcd89e714ea6b30143e7f119b104fc4d75e77ee913f34d59076b40ef2d21967f84e019f84e1fd0465b42cdbf725db449f232b5e47f29df29ed76194db8e16
   languageName: node
   linkType: hard
 
@@ -3096,10 +3078,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.14.0":
-  version: 17.15.0
-  resolution: "globals@npm:17.15.0"
-  checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
+"globals@npm:^17.15.0":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 10/b87261500f1c4719ad256a55322570323fb260458941f9fed2fdf5252b684610b8c1f20c30d03aa10588e96b20a75be3a2aed7d131fc61e95bf4778d1b55dd07
   languageName: node
   linkType: hard
 
