@@ -50,7 +50,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-cypress": "^7.2.0",
     "npm-run-all2": "^9.1.0",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   },
   "dependencies": {
     "@aws-sdk/client-sns": "^3.1181.0",
